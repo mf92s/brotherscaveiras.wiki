@@ -47,4 +47,4 @@ Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos v
 
 10. Link da Política de Privacidade
 
-Você pode acessar nossa Política de Privacidade em uma URL ativa, pública e acessível sem restrições geográficas. [PCMG 2024 (CONCURSO) (apppcmg.blogspot.com)](https://www.blogger.com/blog/post/edit/7180649931478663299/5546801105478574215#)
+Você pode acessar nossa Política de Privacidade em uma URL ativa, pública e acessível sem restrições geográficas. [PCMG 2024 (CONCURSO)
