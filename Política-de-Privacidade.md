@@ -48,3 +48,4 @@ Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos v
 10. Link da Política de Privacidade
 
 Você pode acessar nossa Política de Privacidade em uma URL ativa, pública e acessível sem restrições geográficas. [PCMG 2024 (CONCURSO)
+https://github.com/mf92s/brotherscaveiras/wiki/Pol%C3%ADtica-de-Privacidade
