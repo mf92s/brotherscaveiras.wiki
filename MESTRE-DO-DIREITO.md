@@ -4,7 +4,7 @@ Política de Privacidade
 
 1. Introdução
 
-Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade e garantir a segurança de suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o MESTRE DO DIREITO.
+Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o MESTRE DO DIREITO.
 
 2. Informações que Coletamos
 
