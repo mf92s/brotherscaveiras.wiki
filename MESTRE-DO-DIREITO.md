@@ -1,7 +1,6 @@
 Política de Privacidade
 
-Última atualização: [30/06/2024]
-O app não representa uma entidade governamental.
+Última atualização: [01/07/2024]
 
 1. Introdução
 
