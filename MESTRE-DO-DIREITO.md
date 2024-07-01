@@ -11,7 +11,7 @@ Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidad
 Podemos coletar e processar os seguintes tipos de informações:
 
 Informações Pessoais: Nome e endereço de e-mail fornecidos por você durante o cadastro.
-Informações de Segurança: Senha criptografada armazenada em nosso Firebase.
+
 3. Uso das Informações
 
 As informações que coletamos são usadas para:
@@ -19,12 +19,14 @@ As informações que coletamos são usadas para:
 Criar e gerenciar sua conta.
 Fornecer acesso aos recursos e funcionalidades do aplicativo.
 Melhorar nossos serviços e personalizar sua experiência.
+
 4. Divulgação das Informações
 
 Não compartilhamos suas informações pessoais com terceiros, exceto conforme necessário para:
 
 Cumprir obrigações legais.
 Proteger nossos direitos e propriedades.
+
 5. Segurança das Informações
 
 Implementamos medidas de segurança apropriadas para proteger suas informações pessoais contra acesso não autorizado, alteração, divulgação ou destruição. A senha é armazenada de forma criptografada para garantir sua segurança.
