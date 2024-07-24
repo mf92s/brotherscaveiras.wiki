@@ -5,7 +5,7 @@ O app não representa uma entidade governamental.
 
 1. Introdução
 
-Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade e garantir a segurança de suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o PCMG 2024 (CONCURSO).
+Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade e garantir a segurança de suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o PAPACHARLIE PCMG 2024.
 
 2. Informações que Coletamos
 
@@ -45,8 +45,3 @@ Se você tiver dúvidas sobre esta Política de Privacidade, entre em contato co
 9. Alterações a Esta Política de Privacidade
 
 Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página. Recomendamos revisar esta página regularmente para quaisquer mudanças.
-
-10. Link da Política de Privacidade
-
-Você pode acessar nossa Política de Privacidade em uma URL ativa, pública e acessível sem restrições geográficas. [PCMG 2024 (CONCURSO)
-https://github.com/mf92s/brotherscaveiras/wiki/Pol%C3%ADtica-de-Privacidade
