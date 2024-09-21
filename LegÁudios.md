@@ -9,37 +9,22 @@ O app não representa uma entidade governamental.
 Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade e garantir a segurança de suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o LegÁudios 2024.
 
 2. Informações que Coletamos
+O app não coleta nenhum tipo de informação diretamente do usuário.
 
-Podemos coletar e processar os seguintes tipos de informações:
-
-Informações Pessoais: Nome e endereço de e-mail fornecidos por você durante o cadastro.
-Informações de Segurança: Senha criptografada armazenada em nosso Firebase.
 3. Uso das Informações
+Nosso app não utiliza nenhuma informação do usuário.
+Não compartilhamos suas informações pessoais com terceiros.
 
-As informações que coletamos são usadas para:
-
-Criar e gerenciar sua conta.
-Fornecer acesso aos recursos e funcionalidades do aplicativo.
-Melhorar nossos serviços e personalizar sua experiência.
-4. Divulgação das Informações
-
-Não compartilhamos suas informações pessoais com terceiros, exceto conforme necessário para:
-
-Cumprir obrigações legais.
-Proteger nossos direitos e propriedades.
 5. Segurança das Informações
 
-Implementamos medidas de segurança apropriadas para proteger suas informações pessoais contra acesso não autorizado, alteração, divulgação ou destruição. A senha é armazenada de forma criptografada para garantir sua segurança.
+Implementamos medidas de segurança apropriadas para proteger suas informações pessoais contra acesso não autorizado, alteração, divulgação ou destruição. 
 
 6. Retenção das Informações
 
 Manteremos suas informações pessoais enquanto sua conta estiver ativa ou conforme necessário para fornecer serviços. Podemos reter e usar suas informações conforme necessário para cumprir nossas obrigações legais, resolver disputas e fazer cumprir nossos acordos.
 
-7. Direitos do Usuário
 
-Você tem o direito de acessar, corrigir, ou excluir suas informações pessoais. Para exercer esses direitos, entre em contato conosco pelo e-mail abaixo.
-
-8. Contato
+7. Contato
 
 Se você tiver dúvidas sobre esta Política de Privacidade, entre em contato conosco pelo e-mail: brotherscaveiras@gmail.com
 
