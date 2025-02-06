@@ -1,11 +1,11 @@
 Política de Privacidade
 
-Última atualização: [15/07/2024]
+Última atualização: [06/02/2025]
 O app não representa uma entidade governamental.
 
 1. Introdução
 
-Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade e garantir a segurança de suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o PMMG 2024 (CONCURSO).
+Bem-vindo ao Brothers Caveiras. Estamos comprometidos em proteger sua privacidade e garantir a segurança de suas informações pessoais. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações quando você utiliza nosso aplicativo disponível no Google Play para o PMMG 2026 (CONCURSO).
 
 2. Informações que Coletamos
 
@@ -20,6 +20,7 @@ As informações que coletamos são usadas para:
 Criar e gerenciar sua conta.
 Fornecer acesso aos recursos e funcionalidades do aplicativo.
 Melhorar nossos serviços e personalizar sua experiência.
+
 4. Divulgação das Informações
 
 Não compartilhamos suas informações pessoais com terceiros, exceto conforme necessário para:
